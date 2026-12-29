@@ -1,0 +1,10 @@
+# Original source material. Keep it off the public site.
+Source Files/
+
+# Local preview server and editor settings. The live site doesn't need them.
+.claude/
+
+# Files Windows and macOS create on their own
+Thumbs.db
+desktop.ini
+.DS_Store
