@@ -58,7 +58,7 @@ nav a:not(.button):hover { color: var(--gold-light); }
 .eyebrow-line { display: inline-block; flex: 0 0 1.8rem; height: 1px; background: currentColor; }
 .section-label { color: var(--gold-dark); margin-bottom: 1.25rem; }
 
-.hero { background: var(--navy); color: var(--white); padding: clamp(2.75rem, 5vw, 5rem) 0 0; }
+.hero { background: var(--navy); color: var(--white); padding: clamp(2.75rem, 5vw, 5rem) 0; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.23fr); align-items: center; gap: clamp(1.75rem, 4.5vw, 4.75rem); }
 .hero-content { padding-block: 1.5rem; }
 .hero h1 { font-size: clamp(3.25rem, 6vw, 6rem); line-height: .97; letter-spacing: -.055em; margin-top: 1.35rem; }
@@ -70,11 +70,6 @@ nav a:not(.button):hover { color: var(--gold-light); }
 .hero-photo::after { content: ""; position: absolute; inset: 70% 0 0; background: linear-gradient(transparent, #0a152166); pointer-events: none; }
 .hero-photo figcaption { position: absolute; z-index: 1; bottom: 1rem; left: 1.15rem; right: 1rem; color: white; font-size: .77rem; letter-spacing: .04em; text-shadow: 0 1px 8px #000; }
 .hero-photo figcaption span { color: var(--gold-light); padding: 0 .35rem; }
-.credential-bar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: clamp(2.7rem, 5vw, 4.3rem); padding-block: 1.65rem; border-top: 1px solid #ffffff30; }
-.credential-bar > div { display: flex; flex-direction: column; gap: .12rem; padding-inline: 1.75rem; border-left: 1px solid #ffffff25; }
-.credential-bar > div:first-child { padding-left: 0; border-left: 0; }
-.credential { font-size: 1.05rem; font-weight: 700; color: var(--gold-light); }
-.credential-bar > div > span:last-child { color: #ced9e0; font-size: .86rem; }
 
 .about-section { background: var(--paper); }
 .about-grid { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); gap: clamp(2.5rem, 9vw, 8.25rem); align-items: center; }
@@ -173,12 +168,10 @@ legend { font-weight: 700; font-size: 1.03rem; margin-bottom: .5rem; padding: 0;
   .js nav.open a:not(.button) { padding: .65rem 0; font-size: 1rem; }
   .js nav.open .button { margin-top: .55rem; }
   .hero-grid, .about-grid, .aircraft-grid, .rates-grid, .booking-grid, .contact-grid { grid-template-columns: 1fr; }
-  .hero { padding-top: 2rem; }
+  .hero { padding-block: 2rem; }
   .hero-content { padding: .6rem 0 0; max-width: 42rem; }
   .hero h1 { font-size: clamp(3.6rem, 9vw, 5.5rem); }
   .hero-photo img { height: auto; aspect-ratio: 1.6; }
-  .credential-bar { padding-block: 1.3rem; margin-top: 2.25rem; }
-  .credential-bar > div { padding-inline: .9rem; }
   .about-grid { gap: 2.2rem; }
   .portrait-frame { max-width: 25rem; }
   .about-content { grid-row: 1; }
@@ -197,10 +190,6 @@ legend { font-weight: 700; font-size: 1.03rem; margin-bottom: .5rem; padding: 0;
   .actions { gap: .8rem 1.25rem; margin-top: 1.5rem; }
   .hero-photo img { aspect-ratio: 1.38; }
   .hero-photo figcaption { font-size: .68rem; bottom: .6rem; left: .7rem; }
-  .credential-bar { grid-template-columns: 1fr; gap: 0; padding: 0; }
-  .credential-bar > div { border-left: 0; border-bottom: 1px solid #ffffff20; padding: .8rem 0; }
-  .credential-bar > div:last-child { border-bottom: 0; }
-  .credential-bar > div > span:last-child { font-size: .8rem; }
   .training-grid { grid-template-columns: 1fr; gap: .75rem; }
   .training-card, .training-card:last-child { min-height: 0; gap: 1.4rem; }
   .training-card.featured .button { max-width: 100%; }
