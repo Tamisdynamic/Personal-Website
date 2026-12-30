@@ -59,7 +59,7 @@ nav a:not(.button):hover { color: var(--accent); text-decoration: underline; tex
 
 /* Hero: landing photo on wide screens, parked photo (tall blue sky) on phones */
 .hero {
-  min-height: calc(100svh - 4.5rem);
+  min-height: max(100svh - 4.5rem, 50vw); /* keeps the whole plane in view */
   padding-top: clamp(2.5rem, 8svh, 5rem);
   background: #b9c4cd url("../assets/plane-runway.jpg") left top / max(118%, 100svh * 1.5) auto;
 }
@@ -117,6 +117,7 @@ footer { padding-block: 2rem; font-size: .9375rem; color: var(--muted); }
   .split, .cards, .rates, .booking { grid-template-columns: 1fr; }
   .split .portrait { max-width: 20rem; }
   .hero {
+    min-height: max(100svh - 4.5rem, 65vw + 24rem, 46rem); /* keeps the text above the palm trees */
     color: #fff;
     background: linear-gradient(#12304acc, #12304a80 45%, transparent 65%), url("../assets/plane-parked.jpg") 78% bottom / cover;
   }
