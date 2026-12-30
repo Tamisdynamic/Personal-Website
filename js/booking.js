@@ -9,19 +9,10 @@ const DIRECT_LINKS = {
   review: "",
 };
 
-// Once Michael's own Flight Circle account is ready for students, set this to
-// "https://www.flightcircle.com/v1/". Until then they are sent to contact him.
-const FLIGHT_CIRCLE_SIGN_IN = "";
-
-// Decides how a visitor books.
-//   service: "discovery" | "lesson" | "ground" | "review"
-//   visitor: "new" | "current"
-// Returns one of:
-//   "direct"  - pick a time and pay on Flight Circle, no account needed
-//   "signIn"  - book from the full schedule with an existing Flight Circle account
-//   "contact" - talk to Michael first
-function chooseRoute(service, visitor) {
-  if (visitor === "current") return "signIn";
+// Decides how to book based on the selected training service.
+// Discovery flights can use a direct Flight Circle link when configured.
+// Otherwise, visitors contact Michael to plan their session.
+function chooseRoute(service) {
   if (service === "discovery") return "direct";
   // Michael checks a new student's experience, goals and aircraft first.
   return "contact";
@@ -30,9 +21,6 @@ function chooseRoute(service, visitor) {
 function describeRoute(route, service) {
   if (route === "direct" && DIRECT_LINKS[service]) {
     return { message: "Pick a time and pay online. You don't need an account.", label: "Choose a time", href: DIRECT_LINKS[service] };
-  }
-  if (route === "signIn" && FLIGHT_CIRCLE_SIGN_IN) {
-    return { message: "Sign in to Flight Circle to see the schedule and reserve a time.", label: "Open the schedule", href: FLIGHT_CIRCLE_SIGN_IN };
   }
   // Also covers any route whose link hasn't been added yet.
   return { message: "Get in touch first, so Michael can plan the right session with you.", label: "Contact Michael", href: "#contact" };
@@ -44,8 +32,7 @@ const bookingLink = document.querySelector("#booking-link");
 
 function updateBooking() {
   const service = form.elements.service.value;
-  const visitor = form.elements.visitor.value;
-  const { message, label, href } = describeRoute(chooseRoute(service, visitor), service);
+  const { message, label, href } = describeRoute(chooseRoute(service), service);
 
   bookingMessage.textContent = message;
   bookingLink.textContent = label;
