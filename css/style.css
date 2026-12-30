@@ -82,9 +82,9 @@ nav a:not(.button):hover { color: var(--gold-light); }
 .portrait-frame img { aspect-ratio: 4 / 4.65; object-fit: cover; object-position: center 38%; }
 .portrait-frame figcaption { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .35rem 1rem; padding: .85rem .25rem; font-size: .93rem; font-weight: 700; }
 .portrait-frame figcaption span { font-size: .78rem; font-weight: 600; color: var(--muted); }
-.about-content p:not(.eyebrow), .aircraft-content p:not(.eyebrow), .rates-grid > div:first-child p:not(.eyebrow), .contact-grid p:not(.eyebrow) { margin-top: 1.25rem; }
+.about-content p:not(.eyebrow), .rates-grid > div:first-child p:not(.eyebrow), .contact-grid p:not(.eyebrow) { margin-top: 1.25rem; }
 .intro { font-size: 1.3rem; line-height: 1.5; color: var(--ink); font-weight: 500; }
-.about-content .text-link, .aircraft-content .text-link, .rates-grid .text-link { margin-top: 1.8rem; }
+.about-content .text-link, .rates-grid .text-link { margin-top: 1.8rem; }
 
 .training-section { background: #edf0ee; border-block: 1px solid #e1e5e1; }
 .section-heading { display: grid; grid-template-columns: 1.35fr 1fr; align-items: end; gap: 2rem; margin-bottom: 2.6rem; }
@@ -99,12 +99,20 @@ nav a:not(.button):hover { color: var(--gold-light); }
 .featured .button { flex-shrink: 0; }
 
 .aircraft-section { background: #fff; }
-.aircraft-grid { display: grid; grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr); align-items: center; gap: clamp(2.5rem, 7vw, 6.5rem); }
+.aircraft-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: clamp(1rem, 3vw, 2rem); }
+.aircraft-card { min-width: 0; background: #fff; border: 1px solid var(--line); }
 .aircraft-photo { overflow: hidden; background: #e4e9e8; }
-.aircraft-photo img { height: clamp(28rem, 43vw, 36rem); object-fit: cover; object-position: center 100%; }
-.aircraft-specs { display: grid; grid-template-columns: 1.15fr .9fr .85fr; gap: .85rem; margin-top: 2rem; padding-block: 1.2rem; border-block: 1px solid var(--line); }
-.aircraft-specs dt { font-size: .75rem; color: var(--muted); }
-.aircraft-specs dd { font-size: 1.02rem; font-weight: 700; margin: .25rem 0 0; }
+.aircraft-photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.aircraft-photo .cessna-150-photo { object-position: center 100%; }
+.aircraft-photo .cessna-152-photo { object-position: 57% center; }
+.aircraft-content { display: flex; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; flex-wrap: wrap; padding: clamp(1.2rem, 3vw, 2.2rem); }
+.aircraft-name h3 { font-size: clamp(2rem, 3vw, 2.7rem); }
+.aircraft-name p { margin-top: .45rem; color: var(--muted); font-size: .95rem; }
+.aircraft-price { display: flex; flex-direction: column; color: var(--ink); padding-left: 1.4rem; border-left: 1px solid var(--line); white-space: nowrap; }
+.aircraft-price strong { font-family: var(--serif); font-size: clamp(2.1rem, 3.2vw, 2.8rem); font-weight: 400; line-height: 1; letter-spacing: -.035em; }
+.aircraft-price span { color: var(--muted); font-size: .88rem; margin-top: .2rem; }
+.fleet-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; margin-top: 1.35rem; }
+.fleet-footer p { font-size: .96rem; }
 
 .rates-section { background: var(--paper); }
 .rates-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(2.5rem, 8vw, 7rem); }
@@ -179,7 +187,6 @@ legend { font-weight: 700; font-size: 1.03rem; margin-bottom: .5rem; padding: 0;
   .training-grid { grid-template-columns: 1fr 1fr; }
   .training-card:last-child { grid-column: 1 / -1; min-height: 14rem; }
   .training-card.featured { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
-  .aircraft-photo img { height: auto; aspect-ratio: 4 / 3; object-position: center 100%; }
   .booking-intro { padding-top: 0; }
 }
 @media (max-width: 520px) {
@@ -197,8 +204,8 @@ legend { font-weight: 700; font-size: 1.03rem; margin-bottom: .5rem; padding: 0;
   .training-grid { grid-template-columns: 1fr; gap: .75rem; }
   .training-card, .training-card:last-child { min-height: 0; gap: 1.4rem; }
   .training-card.featured .button { max-width: 100%; }
-  .aircraft-specs { gap: .5rem; }
-  .aircraft-specs dd { font-size: .93rem; }
+  .aircraft-content { padding: 1.2rem; }
+  .aircraft-price { padding-left: 1rem; }
   .booking { padding: 1.25rem; }
   .booking-result .button { width: 100%; }
   .footer-inner { flex-direction: column; align-items: flex-start; gap: .85rem; }
