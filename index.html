@@ -3,116 +3,172 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Michael Tam | Flight Instruction</title>
-  <meta name="description" content="Flight lessons with Michael Tam. Meet your instructor, see what he teaches and get started.">
+  <title>Michael Tam | Bay Area Flight Instructor</title>
+  <meta name="description" content="Personalized Bay Area flight instruction with Michael Tam, CFI, CFII and IGI. Discovery flights, flight training, ground instruction and flight reviews.">
+  <meta name="theme-color" content="#101e2a">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/nav.js" defer></script>
+  <script src="js/booking.js" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-
   <header class="site-header">
-    <a class="brand" href="#top">Michael Tam</a>
-    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav id="site-nav" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#services">Lessons</a>
-      <a href="#aircraft">Aircraft</a>
-      <a href="#contact">Contact</a>
-      <a class="button" href="#book">Book a flight</a>
-    </nav>
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="Michael Tam, flight instruction home">
+        <span class="brand-symbol" aria-hidden="true"><span></span><span></span></span>
+        <span class="brand-name">MICHAEL TAM <small>FLIGHT INSTRUCTION</small></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">≡</span></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Training</a>
+        <a href="#aircraft">Aircraft</a>
+        <a href="#rates">Rates</a>
+        <a href="#contact">Contact</a>
+        <a class="button button-gold" href="#book">Book a flight <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="wrap">
-        <h1>Your runway <em>starts here.</em></h1>
-        <p>One-on-one flight instruction with Michael Tam, from your first time at the controls to your next rating.</p>
-        <div class="actions">
-          <a class="button" href="#book">Book a flight</a>
-          <a class="text-link" href="#services">See lessons</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap split">
-        <img class="portrait" src="assets/michael.jpg" width="720" height="900" alt="Michael in the cockpit during a flight, wearing a headset and sunglasses, with a city below">
-        <div>
-          <h2>Hi, I'm <em>Michael.</em></h2>
-          <p>I'm a flight instructor for airplanes and instrument flying, and a commercial pilot. I teach one-on-one, both in the air and on the ground.</p>
-          <p>I studied economics and political science at UCLA. Now I help people learn to fly, whether it's their first time in a small plane or they're working on their next rating.</p>
-          <dl class="facts">
-            <div><dt>Certificates</dt><dd>CFI, CFII, IGI, Commercial Pilot</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <section class="tint" id="services">
-      <div class="wrap">
-        <h2>Ways to <em>fly</em></h2>
-        <p class="lead">An hour of flying with Michael costs about $180, including the plane and fuel.</p>
-        <div class="cards">
-          <article class="card feature">
-            <h3>Bay Area discovery flight</h3>
-            <p>Your first flying lesson, with the Bay Area below you. Take the controls with Michael beside you and see the Bay from the air. No experience needed.</p>
-            <a class="text-link" href="#book" data-book="discovery">Book a discovery flight</a>
-          </article>
-          <article class="card">
-            <h3>Flight lessons</h3>
-            <p>Training toward a certificate or rating, planned around your goals.</p>
-            <a class="text-link" href="#book" data-book="lesson">Book a lesson</a>
-          </article>
-          <article class="card">
-            <h3>Ground instruction</h3>
-            <p>Weather, regulations, navigation, aircraft systems and checkride preparation.</p>
-            <a class="text-link" href="#book" data-book="ground">Book ground instruction</a>
-          </article>
-          <article class="card">
-            <h3>Flight review</h3>
-            <p>For certificated pilots who need a review to stay current.</p>
-            <a class="text-link" href="#book" data-book="review">Book a flight review</a>
-          </article>
-        </div>
-        <div class="rates">
-          <div>
-            <h3>What an hour costs</h3>
-            <p>Fuel prices vary, so your total may be a little higher or lower. Ground instruction is $50 an hour, since you only pay for Michael's time.</p>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Bay Area flight instruction</p>
+          <h1 id="hero-heading">Learn to fly.<br><em>Fly with confidence.</em></h1>
+          <p class="hero-description">Personalized, one-on-one flight instruction with Michael Tam. From your first time at the controls to your next certificate or rating.</p>
+          <div class="actions">
+            <a class="button button-gold" href="#book">Book a flight <span aria-hidden="true">↗</span></a>
+            <a class="light-link" href="#services">Explore training <span aria-hidden="true">↓</span></a>
           </div>
-          <table>
-            <tbody>
-              <tr><th scope="row">Plane, without fuel</th><td>$100</td></tr>
-              <tr><th scope="row">Fuel</th><td>about $30</td></tr>
-              <tr><th scope="row">Instructor</th><td>$50</td></tr>
-            </tbody>
-            <tfoot>
-              <tr><th scope="row">Total per hour</th><td>about $180</td></tr>
-            </tfoot>
-          </table>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/plane-runway.jpg" width="1320" height="880" alt="Red and white Cessna 152 just above a runway" fetchpriority="high">
+          <figcaption>Cessna 152 <span aria-hidden="true">/</span> Flight training aircraft</figcaption>
+        </figure>
+      </div>
+      <div class="credential-bar wrap" aria-label="Instructor credentials">
+        <div><span class="credential">CFI · CFII</span><span>Flight &amp; instrument instructor</span></div>
+        <div><span class="credential">IGI</span><span>Instrument ground instructor</span></div>
+        <div><span class="credential">Commercial pilot</span><span>FAA pilot certificate</span></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="wrap about-grid">
+        <figure class="portrait-frame">
+          <img src="assets/michael.jpg" width="720" height="900" loading="lazy" alt="Michael Tam wearing a headset and sunglasses in the cockpit">
+          <figcaption>Michael Tam <span>CFI · CFII · IGI</span></figcaption>
+        </figure>
+        <div class="about-content">
+          <p class="eyebrow section-label"><span class="eyebrow-line"></span> Meet your instructor</p>
+          <h2>Hi, I’m Michael.</h2>
+          <p class="intro">Learning to fly is personal. Your training should be, too.</p>
+          <p>I’m a certificated flight instructor, instrument flight instructor, instrument ground instructor and commercial pilot. I provide individualized instruction in the airplane and on the ground, whether you’re discovering aviation for the first time or preparing for your next rating.</p>
+          <p>I studied economics and political science at UCLA. My goal as your instructor is to help you build the knowledge, judgment and confidence to become a capable, independent pilot.</p>
+          <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
-    <section id="aircraft">
-      <div class="wrap split">
-        <div>
-          <h2>Meet the <em>plane</em></h2>
-          <p>This is a 1978 Cessna 152, a small two-seat plane. You sit side by side, so Michael is right next to you the whole time.</p>
-        </div>
-        <picture>
-          <source media="(max-width: 860px)" srcset="assets/plane-runway.jpg" width="1320" height="880">
-          <img src="assets/plane-parked.jpg" width="1320" height="1760" loading="lazy" alt="Red and white Cessna 152 on the ground">
-        </picture>
-      </div>
-    </section>
-
-    <section class="book" id="book">
+    <section class="section training-section" id="services">
       <div class="wrap">
-        <h2>Book your <em>flight</em></h2>
-        <p class="lead">Answer two questions to see how to book.</p>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-label"><span class="eyebrow-line"></span> Flight &amp; ground training</p>
+            <h2>Find your next<br class="desktop-break"> step in aviation.</h2>
+          </div>
+          <p>Training tailored to your experience and goals, from an introductory flight to focused preparation for your next milestone.</p>
+        </div>
+        <div class="training-grid">
+          <article class="training-card featured">
+            <div>
+              <p class="card-kicker">New to flying?</p>
+              <h3>Bay Area discovery flight</h3>
+              <p>See the Bay Area from above and experience what it’s like to fly an airplane with Michael beside you. No experience required.</p>
+            </div>
+            <a class="button button-gold" href="#book" data-book="discovery">Book a discovery flight <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="training-card">
+            <div>
+              <h3>Flight lessons</h3>
+              <p>One-on-one instruction toward your pilot certificate or rating, with training planned around your goals and progress.</p>
+            </div>
+            <a class="text-link" href="#book" data-book="lesson">Book a lesson <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="training-card">
+            <div>
+              <h3>Ground instruction</h3>
+              <p>Build your aeronautical knowledge in weather, regulations, navigation, systems and checkride preparation.</p>
+            </div>
+            <a class="text-link" href="#book" data-book="ground">Book ground instruction <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="training-card">
+            <div>
+              <h3>Flight reviews</h3>
+              <p>For certificated pilots looking to stay current, refresh their skills and fly with renewed confidence.</p>
+            </div>
+            <a class="text-link" href="#book" data-book="review">Book a flight review <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="aircraft" class="section aircraft-section">
+      <div class="wrap aircraft-grid">
+        <div class="aircraft-content">
+          <p class="eyebrow section-label"><span class="eyebrow-line"></span> The aircraft</p>
+          <h2>Meet the<br>Cessna 152.</h2>
+          <p class="intro">A proven platform for learning to fly.</p>
+          <p>The 1978 Cessna 152 is a two-seat, single-engine trainer. You and your instructor sit side by side, so every flight is a chance to learn hands-on.</p>
+          <dl class="aircraft-specs">
+            <div><dt>Aircraft</dt><dd>Cessna 152</dd></div>
+            <div><dt>Model year</dt><dd>1978</dd></div>
+            <div><dt>Seating</dt><dd>2 seats</dd></div>
+          </dl>
+          <a class="text-link" href="#rates">View training rates <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="aircraft-photo">
+          <img src="assets/plane-parked.jpg" width="1320" height="1760" loading="lazy" alt="Red and white Cessna 152 parked on the ramp">
+        </figure>
+      </div>
+    </section>
+
+    <section id="rates" class="section rates-section">
+      <div class="wrap rates-grid">
+        <div>
+          <p class="eyebrow section-label"><span class="eyebrow-line"></span> Transparent pricing</p>
+          <h2>Know what<br>you’re paying for.</h2>
+          <p>Flight training costs approximately $180 per hour, including the aircraft, fuel and instruction. Actual fuel costs vary.</p>
+          <p>Ground instruction is $50 per hour with no aircraft or fuel costs.</p>
+          <a class="text-link" href="#book">Plan your first session <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="rate-panel">
+          <p class="rate-label">Estimated flight training rate</p>
+          <div class="rate-total"><span>$180</span><span>/ hour</span></div>
+          <table aria-label="Hourly flight training cost breakdown">
+            <tbody>
+              <tr><th scope="row">Aircraft rental (dry)</th><td>$100</td></tr>
+              <tr><th scope="row">Fuel (estimated)</th><td>$30</td></tr>
+              <tr><th scope="row">Flight instruction</th><td>$50</td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">Estimated hourly total</th><td>$180</td></tr></tfoot>
+          </table>
+          <p class="rate-note">Fuel costs may fluctuate. Ground instruction: $50/hr.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section book-section" id="book">
+      <div class="wrap booking-grid">
+        <div class="booking-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Ready to get started?</p>
+          <h2>Your next flight<br><em>starts here.</em></h2>
+          <p>Tell me what you’d like to book and whether we’ve flown together before.</p>
+        </div>
         <form class="booking" id="booking-form">
           <fieldset>
             <legend>What would you like to book?</legend>
@@ -123,29 +179,38 @@
           </fieldset>
           <fieldset>
             <legend>Have you flown with Michael before?</legend>
-            <label><input type="radio" name="visitor" value="new" checked> No, I'm new</label>
-            <label><input type="radio" name="visitor" value="current"> Yes, I'm a current student</label>
+            <label><input type="radio" name="visitor" value="new" checked> No, I’m new</label>
+            <label><input type="radio" name="visitor" value="current"> Yes, I’m a current student</label>
           </fieldset>
           <div class="booking-result" aria-live="polite">
             <p id="booking-message">To book, get in touch with Michael.</p>
-            <a class="button" id="booking-link" href="#contact">Contact Michael</a>
+            <a class="button button-dark" id="booking-link" href="#contact">Contact Michael</a>
           </div>
         </form>
       </div>
     </section>
 
-    <section class="tint" id="contact">
-      <div class="wrap narrow">
-        <h2>Talk to <em>Michael</em></h2>
-        <p>Email or call Michael with what you'd like to do and when you're free.</p>
-        <p class="contact-link"><a class="button" href="mailto:miketam341@gmail.com?subject=Flight%20lessons">miketam341@gmail.com</a> <a class="text-link" href="tel:+14153788379">(415) 378-8379</a></p>
+    <section id="contact" class="section contact-section">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow section-label"><span class="eyebrow-line"></span> Contact</p>
+          <h2>Let’s talk flying.</h2>
+          <p>Questions about training, availability or your next step? I’d be happy to hear from you.</p>
+        </div>
+        <div class="contact-methods">
+          <a href="mailto:miketam341@gmail.com?subject=Flight%20lessons"><span><small>Email</small>miketam341@gmail.com</span><span aria-hidden="true">↗</span></a>
+          <a href="tel:+14153788379"><span><small>Phone</small>(415) 378-8379</span><span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer><div class="wrap">© 2026 Michael Tam</div></footer>
-
-  <script src="js/booking.js"></script>
-  <script src="js/nav.js"></script>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong>Michael Tam</strong><span>Flight instruction · Bay Area, California</span></div>
+      <p>© 2026 Michael Tam</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
 </html>

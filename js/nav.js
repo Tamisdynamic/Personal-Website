@@ -13,3 +13,10 @@ menuButton.addEventListener("click", () => setMenu(!nav.classList.contains("open
 nav.addEventListener("click", (event) => {
   if (event.target.closest("a")) setMenu(false);
 });
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && nav.classList.contains("open")) {
+    setMenu(false);
+    menuButton.focus();
+  }
+});
+window.matchMedia("(max-width: 850px)").addEventListener("change", () => setMenu(false));
