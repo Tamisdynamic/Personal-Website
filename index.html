@@ -3,14 +3,133 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Michael Tam</title>
-  <meta name="description" content="Michael Tam's website is coming soon.">
+  <title>Michael Tam | Flight Instruction</title>
+  <meta name="description" content="Flight lessons with Michael Tam. Meet your instructor, see what he teaches and get started.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <h1>Michael Tam</h1>
-    <p>Website coming soon.</p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top">Michael Tam</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">Lessons</a>
+      <a href="#aircraft">Aircraft</a>
+      <a href="#contact">Contact</a>
+      <a class="button" href="#book">Book a flight</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <h1>Your runway <em>starts here.</em></h1>
+        <p>One-on-one flight instruction with Michael Tam, from your first time at the controls to your next rating.</p>
+        <div class="actions">
+          <a class="button" href="#book">Book a flight</a>
+          <a class="text-link" href="#services">See lessons</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap narrow">
+        <div>
+          <h2>Hi, I'm <em>Michael.</em></h2>
+          <p>I'm a flight instructor for airplanes and instrument flying, and a commercial pilot. I teach one-on-one, both in the air and on the ground.</p>
+          <p>I studied economics and political science at UCLA. Now I help people learn to fly, whether it's their first time in a small plane or they're working on their next rating.</p>
+          <dl class="facts">
+            <div><dt>Certificates</dt><dd>CFI, CFII, IGI, Commercial Pilot</dd></div>
+            <div><dt>Languages</dt><dd>English, Cantonese</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint" id="services">
+      <div class="wrap">
+        <h2>Ways to <em>fly</em></h2>
+        <p class="lead">Contact Michael for current rates and aircraft options.</p>
+        <div class="cards">
+          <article class="card feature">
+            <h3>Discovery flight</h3>
+            <p>Your first time at the controls, with Michael beside you. No experience needed.</p>
+            <a class="text-link" href="#book" data-book="discovery">Book a discovery flight</a>
+          </article>
+          <article class="card">
+            <h3>Flight lessons</h3>
+            <p>Training toward a certificate or rating, planned around your goals.</p>
+            <a class="text-link" href="#book" data-book="lesson">Book a lesson</a>
+          </article>
+          <article class="card">
+            <h3>Ground instruction</h3>
+            <p>Weather, regulations, navigation, aircraft systems and checkride preparation.</p>
+            <a class="text-link" href="#book" data-book="ground">Book ground instruction</a>
+          </article>
+          <article class="card">
+            <h3>Flight review</h3>
+            <p>For certificated pilots who need a review to stay current.</p>
+            <a class="text-link" href="#book" data-book="review">Book a flight review</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="aircraft">
+      <div class="wrap split">
+        <div>
+          <h2>Meet the <em>plane</em></h2>
+          <p>This is a 1978 Cessna 152, a small two-seat plane. You sit side by side, so Michael is right next to you the whole time.</p>
+        </div>
+        <picture>
+          <source media="(max-width: 860px)" srcset="assets/plane-runway.jpg" width="1320" height="880">
+          <img src="assets/plane-parked.jpg" width="1320" height="1760" loading="lazy" alt="Red and white Cessna 152 on the ground">
+        </picture>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="wrap">
+        <h2>Book your <em>flight</em></h2>
+        <p class="lead">Answer two questions to see how to book.</p>
+        <form class="booking" id="booking-form">
+          <fieldset>
+            <legend>What would you like to book?</legend>
+            <label><input type="radio" name="service" value="discovery" checked> Discovery flight</label>
+            <label><input type="radio" name="service" value="lesson"> Flight lesson</label>
+            <label><input type="radio" name="service" value="ground"> Ground instruction</label>
+            <label><input type="radio" name="service" value="review"> Flight review</label>
+          </fieldset>
+          <fieldset>
+            <legend>Have you flown with Michael before?</legend>
+            <label><input type="radio" name="visitor" value="new" checked> No, I'm new</label>
+            <label><input type="radio" name="visitor" value="current"> Yes, I'm a current student</label>
+          </fieldset>
+          <div class="booking-result" aria-live="polite">
+            <p id="booking-message">To book, get in touch with Michael.</p>
+            <a class="button" id="booking-link" href="#contact">Contact Michael</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="tint" id="contact">
+      <div class="wrap narrow">
+        <h2>Talk to <em>Michael</em></h2>
+        <p>Email Michael with what you'd like to do and when you're free.</p>
+        <p class="contact-link"><a class="button" href="mailto:miketam341@gmail.com?subject=Flight%20lessons">miketam341@gmail.com</a></p>
+      </div>
+    </section>
   </main>
+
+  <footer><div class="wrap">© 2026 Michael Tam</div></footer>
+
+  <script src="js/booking.js"></script>
+  <script src="js/nav.js"></script>
 </body>
 </html>
