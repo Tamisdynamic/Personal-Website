@@ -76,11 +76,12 @@ nav a:not(.button):hover { color: var(--gold-light); }
 .bio-credentials { display: inline-block; font-family: var(--sans); font-size: clamp(1.1rem, 1.65vw, 1.4rem); font-weight: 600; color: var(--gold-dark); letter-spacing: 0; white-space: nowrap; vertical-align: middle; }
 .about-content { grid-area: biography; min-width: 0; max-width: 70ch; }
 .about-content p:first-child { margin-top: 0; }
-.bio-photo-stack { grid-area: portrait; display: grid; gap: 1.25rem; min-width: 0; width: 100%; max-width: 31rem; align-self: start; }
+.bio-photo-stack { grid-area: portrait; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; min-width: 0; width: 100%; max-width: 31rem; align-self: start; }
+.bio-photo-stack > :first-child { grid-column: 1 / -1; }
 .portrait-frame { position: relative; min-width: 0; padding: .8rem .8rem 0; border: 1px solid #cdd4d4; }
 .portrait-frame img { aspect-ratio: 4 / 4.65; object-fit: cover; object-position: center 38%; }
-.bio-aircraft-photo { padding-bottom: .8rem; }
-.bio-aircraft-photo img { aspect-ratio: auto; height: auto; object-fit: contain; }
+.bio-aircraft-photo, .bio-graduation-photo { padding: .5rem; display: grid; place-items: center; }
+.bio-aircraft-photo img, .bio-graduation-photo img { aspect-ratio: auto; height: auto; object-fit: contain; }
 .portrait-frame figcaption { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .35rem 1rem; padding: .85rem .25rem; font-size: .93rem; font-weight: 700; }
 .portrait-frame figcaption span { font-size: .78rem; font-weight: 600; color: var(--muted); }
 .about-content p + p, .rates-grid > div:first-child p:not(.eyebrow), .contact-grid p:not(.eyebrow) { margin-top: 1.25rem; }
