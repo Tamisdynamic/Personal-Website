@@ -68,9 +68,6 @@ nav a:not(.button):hover { color: var(--gold-light); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.1rem 1.55rem; margin-top: 2rem; }
 .hero-photo { position: relative; min-width: 0; overflow: hidden; border: 1px solid #ffffff30; }
 .hero-photo img { height: clamp(23rem, 37vw, 34rem); object-fit: cover; object-position: 61% 50%; }
-.hero-photo::after { content: ""; position: absolute; inset: 70% 0 0; background: linear-gradient(transparent, #0a152166); pointer-events: none; }
-.hero-photo figcaption { position: absolute; z-index: 1; bottom: 1rem; left: 1.15rem; right: 1rem; color: white; font-size: .77rem; letter-spacing: .04em; text-shadow: 0 1px 8px #000; }
-.hero-photo figcaption span { color: var(--gold-light); padding: 0 .35rem; }
 
 .about-section { background: var(--paper); }
 .about-grid { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); gap: clamp(2.5rem, 9vw, 8.25rem); align-items: center; }
@@ -190,7 +187,6 @@ legend { font-weight: 700; font-size: 1.03rem; margin-bottom: .5rem; padding: 0;
   .hero-description { font-size: 1rem; margin-top: 1.2rem; }
   .actions { gap: .8rem 1.25rem; margin-top: 1.5rem; }
   .hero-photo img { aspect-ratio: 1.38; }
-  .hero-photo figcaption { font-size: .68rem; bottom: .6rem; left: .7rem; }
   .training-grid { grid-template-columns: 1fr; gap: .75rem; }
   .training-card, .training-card:last-child { min-height: 0; gap: 1.4rem; }
   .training-card.featured .button { max-width: 100%; }
