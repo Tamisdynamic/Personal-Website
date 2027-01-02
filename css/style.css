@@ -144,6 +144,8 @@ legend { font-weight: 700; font-size: 1.03rem; margin-bottom: .5rem; padding: 0;
 .booking-result { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; justify-content: space-between; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .booking-result p { flex: 1 1 14rem; margin: 0; font-size: .94rem; }
 .booking-result .button { flex: 0 0 auto; }
+#booking-calendar { width: 100%; height: 44rem; border: 0; }
+#booking-calendar[hidden] { display: none; }
 
 .contact-section { background: #fff; }
 .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(2rem, 7vw, 6rem); align-items: center; }
@@ -178,8 +180,12 @@ legend { font-weight: 700; font-size: 1.03rem; margin-bottom: .5rem; padding: 0;
   .hero-content { padding: .6rem 0 0; max-width: 42rem; }
   .hero h1 { font-size: clamp(3.6rem, 9vw, 5.5rem); }
   .hero-photo img { height: auto; aspect-ratio: 1.6; }
-  .about-grid { grid-template-areas: "title" "portrait" "biography"; grid-template-rows: auto auto auto; row-gap: 1.5rem; }
-  .bio-photo-stack { max-width: 25rem; }
+  .about-grid { grid-template-areas: "title" "portrait" "biography" "aircraft" "graduation"; grid-template-rows: none; row-gap: 1.5rem; }
+  /* Only the portrait comes before the story; the other two photos follow it. */
+  .bio-photo-stack { display: contents; }
+  .portrait-frame { grid-area: portrait; max-width: 25rem; }
+  .bio-aircraft-photo { grid-area: aircraft; }
+  .bio-graduation-photo { grid-area: graduation; }
   .about-content { max-width: 70ch; }
   .section-heading { grid-template-columns: 1fr; align-items: start; gap: 1rem; margin-bottom: 1.6rem; }
   .desktop-break { display: none; }
