@@ -23,7 +23,7 @@ h2 { font-size: clamp(2.8rem, 5.2vw, 4.55rem); line-height: 1; letter-spacing: -
 h3 { font-size: clamp(1.8rem, 2.6vw, 2.35rem); line-height: 1.08; letter-spacing: -.025em; }
 p { color: var(--muted); }
 a { color: inherit; text-underline-offset: .23em; }
-:focus-visible { outline: 3px solid #c48425; outline-offset: 5px; }
+:focus-visible { outline: 3px solid #b5761c; outline-offset: 5px; }
 img { display: block; width: 100%; height: auto; }
 .wrap { width: min(100% - 7rem, 76rem); margin-inline: auto; }
 .section { padding-block: clamp(4.4rem, 8vw, 7.5rem); }
@@ -159,6 +159,16 @@ legend { font-weight: 700; font-size: 1.03rem; margin-bottom: .5rem; padding: 0;
 .footer-inner strong { display: block; font-size: 1rem; }
 .footer-inner div span, .footer-inner p, .footer-inner a { color: #cbd6de; font-size: .85rem; }
 .footer-inner a { text-decoration: none; }
+.footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.footer-inner .footer-links a { text-decoration: underline; }
+
+.policy { max-width: 70ch; }
+.policy h1 { font-size: clamp(2.8rem, 5.2vw, 4.55rem); line-height: 1; letter-spacing: -.045em; margin-bottom: 1.5rem; }
+.policy h2 { font-size: clamp(1.6rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -.025em; margin-top: 2.5rem; }
+.policy p, .policy ul { margin-top: .9rem; }
+.policy ul { padding-left: 1.25rem; color: var(--muted); }
+.policy li + li { margin-top: .5rem; }
+.policy p a, .policy li a { color: var(--ink); font-weight: 500; overflow-wrap: anywhere; }
 
 @media (max-width: 1080px) {
   .wrap { width: calc(100% - 4.5rem); }
